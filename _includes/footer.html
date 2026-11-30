@@ -30,7 +30,7 @@
         <p>{{ site.school.address }}</p>
         <p><a href="tel:{{ site.school.phone_link }}">{{ site.school.phone_display }}</a></p>
         <p><a href="mailto:{{ site.school.email }}">{{ site.school.email }}</a></p>
-        {% if site.school.instagram != "" %}<p><a href="https://instagram.com/{{ site.school.instagram }}">Instagram: @{{ site.school.instagram }}</a></p>{% endif %}
+        {% if site.school.email_admin %}<p><a href="mailto:{{ site.school.email_admin }}">{{ site.school.email_admin }}</a></p>{% endif %}
         {% if site.school.facebook != "" %}<p><a href="{{ site.school.facebook }}">Facebook</a></p>{% endif %}
       </address>
     </div>
